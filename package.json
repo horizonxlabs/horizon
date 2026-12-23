@@ -64,14 +64,14 @@
     "dev:setup": "node scripts/dev/setup.mjs"
   },
   "devDependencies": {
-    "@types/node": "^26.6.2",
+    "@types/node": "^26.6.12",
     "@types/react": "^19.2.18",
     "@types/react-dom": "^19.2.4",
-    "oxlint": "1.85.0",
-    "prettier": "3.9.9",
+    "oxlint": "1.98.0",
+    "prettier": "3.10.3",
     "prettier-plugin-tailwindcss": "^0.8.1",
-    "tsx": "^4.23.15",
-    "typescript": "^7.0.2",
+    "tsx": "^4.23.16",
+    "typescript": "^7.1.2",
     "yaml": "^2.9.1"
   },
   "dependencies": {
